@@ -1,0 +1,11 @@
+[package]
+name = "rust-interview-questions"
+version = "0.1.0"
+edition = "2021"
+authors = ["DavidCanHelp"]
+description = "A TUI application for practicing common interview coding questions in Rust"
+license = "MIT"
+
+[dependencies]
+ratatui = "0.29"
+crossterm = "0.28"
